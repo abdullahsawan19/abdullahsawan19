@@ -6,7 +6,7 @@
 
 - I’m a frontend developer specializing in **React.js, Next.js, JavaScript, and TypeScript**.
 - I have **1 year of freelance experience**, working with 5 clients and building responsive web applications.
-- I’ve built and deployed ** full-featured applications**, including multi-tenant SaaS platforms and role-based dashboards.
+- I’ve built and deployed **full-featured applications**, including multi-tenant SaaS platforms and role-based dashboards.
 - I led teams on graduation projects, including **TeachBase**, a multi-tenant SaaS platform built by a team of 6.
 - I enjoy building full-stack products with **Node.js, Express, MongoDB, and Supabase**.
 - I’m open to collaborating on **React / Next.js projects** and **Node.js APIs**.
